@@ -82,28 +82,34 @@ export const Hero: React.FC<HeroProps> = ({
             </div>
 
             {/* Badges */}
-            <div className="pt-6 border-t border-emerald-800/60 grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-lg">
-              <div className="flex items-center gap-2">
-                <Star className="w-5 h-5 text-amber-400 fill-amber-400" />
-                <div>
-                  <p className="text-sm font-bold text-white">4.8 / 5.0</p>
-                  <p className="text-xs text-emerald-300">500+ Local Reviews</p>
+            <div className="pt-6 border-t border-emerald-800/60 grid grid-cols-3 gap-2 sm:gap-4 max-w-xl">
+              <div className="flex items-center gap-1.5 sm:gap-2">
+                <Star className="w-4 h-4 sm:w-5 h-5 text-amber-400 fill-amber-400 shrink-0" />
+                <div className="min-w-0">
+                  <p className="text-[10px] sm:text-sm font-bold text-white leading-tight">4.8 / 5.0</p>
+                  <p className="text-[8px] sm:text-xs text-emerald-300 leading-tight">
+                    500+ <span className="hidden min-[370px]:inline">Local</span> Reviews
+                  </p>
                 </div>
               </div>
 
-              <div className="flex items-center gap-2">
-                <ShieldCheck className="w-5 h-5 text-emerald-400" />
-                <div>
-                  <p className="text-sm font-bold text-white">100% Irish Beef</p>
-                  <p className="text-xs text-emerald-300">Locally Sourced</p>
+              <div className="flex items-center gap-1.5 sm:gap-2">
+                <ShieldCheck className="w-4 h-4 sm:w-5 h-5 text-emerald-400 shrink-0" />
+                <div className="min-w-0">
+                  <p className="text-[10px] sm:text-sm font-bold text-white leading-tight">
+                    100% Irish <span className="hidden min-[370px]:inline">Beef</span>
+                  </p>
+                  <p className="text-[8px] sm:text-xs text-emerald-300 leading-tight truncate">Locally Sourced</p>
                 </div>
               </div>
 
-              <div className="flex items-center gap-2">
-                <Utensils className="w-5 h-5 text-amber-400" />
-                <div>
-                  <p className="text-sm font-bold text-white">Hand-Cut Chips</p>
-                  <p className="text-xs text-emerald-300">Made Fresh Daily</p>
+              <div className="flex items-center gap-1.5 sm:gap-2">
+                <Utensils className="w-4 h-4 sm:w-5 h-5 text-amber-400 shrink-0" />
+                <div className="min-w-0">
+                  <p className="text-[10px] sm:text-sm font-bold text-white leading-tight">
+                    Hand-Cut <span className="hidden min-[370px]:inline">Chips</span>
+                  </p>
+                  <p className="text-[8px] sm:text-xs text-emerald-300 leading-tight truncate">Made Fresh</p>
                 </div>
               </div>
             </div>
