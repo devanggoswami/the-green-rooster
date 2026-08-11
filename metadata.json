@@ -1,0 +1,6 @@
+{
+  "name": "The Green Rooster",
+  "description": "The Green Rooster Restaurant & Diner - Authentic Irish Fast Food, Gourmet Burgers, Fish & Chips, Online Table Booking, Menu, Gallery and Contact in Kerry, Ireland.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
