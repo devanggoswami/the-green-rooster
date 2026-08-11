@@ -9,6 +9,7 @@ import { ContactSection } from './components/ContactSection';
 import { CartDrawer } from './components/CartDrawer';
 import { Footer } from './components/Footer';
 import { MenuItem, CartItem } from './types';
+import { MENU_ITEMS } from './data/restaurantData';
 
 export default function App() {
   const [activeSection, setActiveSection] = useState<string>('hero');
@@ -75,6 +76,12 @@ export default function App() {
           onOrderOnline={() => {
             scrollToSection('menu');
             setIsCartOpen(true);
+          }}
+          onAddBurgerToCart={() => {
+            const burgerItem = MENU_ITEMS.find((item) => item.id === 'b1');
+            if (burgerItem) {
+              handleAddToCart(burgerItem);
+            }
           }}
         />
 

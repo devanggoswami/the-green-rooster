@@ -2,6 +2,7 @@ import { MenuItem, GalleryItem, Review } from '../types';
 import dinerAmbiance from '../assets/diner_ambiance.jpg';
 import dinerExterior from '../assets/diner_exterior.jpg';
 import pieGuinness from '../assets/pie_guinness.jpg';
+import curryChips from '../assets/curry_chips.jpg';
 
 export const RESTAURANT_INFO = {
   name: "The Green Rooster",
@@ -156,7 +157,7 @@ export const MENU_ITEMS: MenuItem[] = [
     description: 'Golden chips loaded with rich Irish curry sauce, creamy garlic dressing, and shredded cheddar.',
     price: 5.80,
     category: 'loaded_fries',
-    image: 'https://images.unsplash.com/photo-1576107232684-1279f3908594?auto=format&fit=crop&w=800&q=80',
+    image: curryChips,
     isVegetarian: true,
     calories: 610
   },

@@ -7,12 +7,14 @@ interface HeroProps {
   onExploreMenu: () => void;
   onBookTable: () => void;
   onOrderOnline: () => void;
+  onAddBurgerToCart?: () => void;
 }
 
 export const Hero: React.FC<HeroProps> = ({
   onExploreMenu,
   onBookTable,
   onOrderOnline,
+  onAddBurgerToCart,
 }) => {
   return (
     <section id="hero" className="relative min-h-[92vh] flex items-center pt-24 pb-16 overflow-hidden bg-emerald-950 text-white">
@@ -137,7 +139,14 @@ export const Hero: React.FC<HeroProps> = ({
                   <p className="text-[11px] text-emerald-200 truncate">Bacon & Irish Cheddar • €7.50</p>
                 </div>
                 <button
-                  onClick={onOrderOnline}
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    if (onAddBurgerToCart) {
+                      onAddBurgerToCart();
+                    } else {
+                      onOrderOnline();
+                    }
+                  }}
                   className="bg-amber-500 text-emerald-950 px-3 py-1.5 rounded-lg font-bold text-xs hover:bg-amber-400 transition-colors shrink-0 shadow-md"
                 >
                   Order
