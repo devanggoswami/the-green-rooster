@@ -53,7 +53,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
 
   return (
     <div className="fixed inset-0 z-50 overflow-hidden bg-slate-950/80 backdrop-blur-sm animate-fade-in">
-      <div className="absolute inset-y-0 right-0 max-w-full flex pl-10">
+      <div className="absolute inset-y-0 right-0 max-w-full flex pl-0 sm:pl-10">
         <div className="w-screen max-w-md bg-emerald-950 border-l border-emerald-800 text-white shadow-2xl flex flex-col justify-between">
           {/* Header */}
           <div className="p-6 bg-emerald-900/60 border-b border-emerald-800 flex items-center justify-between">
